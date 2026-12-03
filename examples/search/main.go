@@ -7,7 +7,7 @@ import (
 	"log"
 	"os"
 
-	"github.com/andrew/swh-go"
+	"github.com/git-pkgs/swh-go"
 )
 
 func main() {

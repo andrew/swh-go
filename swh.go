@@ -12,7 +12,7 @@ import (
 	"fmt"
 	"net/http"
 
-	"github.com/andrew/swh-go/internal/gen"
+	"github.com/git-pkgs/swh-go/internal/gen"
 )
 
 // DefaultBaseURL is the public Software Heritage archive.

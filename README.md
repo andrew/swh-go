@@ -5,11 +5,11 @@ Web API.
 
 Software Heritage documents its API in prose only, so the typed request
 methods here are generated from a description produced by
-[swh-openapi](https://github.com/andrew/swh-openapi), which reads swh-web's own
+[swh-openapi](https://github.com/git-pkgs/swh-openapi), which reads swh-web's own
 endpoint documentation. `openapi.yaml` is vendored, and `internal/gen` is
 generated from it and committed, so `go build` is the only step required.
 
-    go get github.com/andrew/swh-go
+    go get github.com/git-pkgs/swh-go@main
 
 ## Usage
 
