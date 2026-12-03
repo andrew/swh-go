@@ -1,4 +1,4 @@
-SPEC_URL ?= https://raw.githubusercontent.com/andrew/swh-openapi/main/openapi.yaml
+SPEC_URL ?= https://raw.githubusercontent.com/git-pkgs/swh-openapi/main/openapi.yaml
 
 .PHONY: all generate spec test lint tidy
 

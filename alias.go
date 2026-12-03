@@ -1,6 +1,6 @@
 package swh
 
-import "github.com/andrew/swh-go/internal/gen"
+import "github.com/git-pkgs/swh-go/internal/gen"
 
 // Response types, aliased from the generated package so callers need not
 // import it. Each is named after the route that first returns its shape;

@@ -1,4 +1,4 @@
-module github.com/andrew/swh-go
+module github.com/git-pkgs/swh-go
 
 go 1.26.0
 
